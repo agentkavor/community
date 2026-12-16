@@ -53,6 +53,7 @@ Illustration de l’interface avec les valeurs relevées dans la capture de réf
 - Une fenêtre devient ambrée lorsqu'elle atteint le seuil de rotation. L'indicateur entier devient rouge clair
   lorsque tous les comptes qu'Automatic peut utiliser dans ce Workspace ont atteint ou dépassé le seuil configuré,
   d'après des relevés confirmés. C'est une information de capacité, pas un blocage du travail.
+- Un compte Claude que Kavor ne lit que partiellement, avec la légende **Partial reading**, compte comme sans capacité lorsqu'une fenêtre lue atteint ou dépasse le seuil. Un compte lu partiellement n'est jamais choisi avant un compte lu entièrement qui a de la marge.
 
 ### Vérifier les fenêtres et le relevé
 

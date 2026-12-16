@@ -54,6 +54,12 @@ Avant toute modification, résumez la contrainte et la prochaine étape convenue
 
 **Résultat attendu.** Codex indique que les modifications se limitent à `README.md` et explique ce qu’il reste à faire. Si la réponse ne reprend pas cette contrainte, rappelez-la avant d’autoriser la modification. Si vous revenez manuellement à un provider déjà utilisé par ce CodingAgent, Kavor reprend la session précédente de ce provider et lui donne accès à ce qui s’est passé depuis le dernier changement.
 
+## Réglages de démarrage et invites pendant un handoff
+
+- **Les réglages de démarrage restent propres à chaque provider.** Kavor conserve le modèle, l'autorisation et les arguments CLI de chaque provider utilisé par le CodingAgent. Revenir à un provider restaure ses propres réglages. Un provider jamais utilisé par le CodingAgent démarre avec ses valeurs par défaut, et rien n'est copié depuis le provider précédent. Avec un Role, le Role définit le modèle et le niveau de réflexion.
+- **Skip trust prompts s'applique au nouveau démarrage.** Lorsque l'option est active, Kavor répond à l'invite de confiance du dossier de la destination et le handoff continue. Lorsqu'elle est désactivée et que Claude Code demande s'il faut faire confiance au dossier, Kavor ne répond à rien. Le handoff échoue avec le message « Claude Code is asking whether to trust this folder. Answer it in the terminal, then retry. »
+- **Les invites de mise à jour ne sont jamais répondues à votre place.** Lorsque la destination ouvre son propre écran de mise à jour, par exemple le « Update available » de Codex, le handoff échoue et indique que le provider affiche son invite de mise à jour, à traiter dans le terminal avant de réessayer. Le CodingAgent reste sur le provider et la session d'origine. Cela vaut aussi pour les handoffs automatiques.
+
 ## Quand Kavor peut changer de provider automatiquement
 
 Si la capacité d’un provider est épuisée, Kavor peut chercher une autre option à la fin du tour. La rotation des comptes est prioritaire et utilise un autre compte chez le **même provider**. Un Handoff automatique change de **provider** et exige que Kavor confirme l’épuisement de la capacité des comptes éligibles chez le provider actuel. Un compte fixe, des données d’utilisation insuffisantes pour conclure ou de la capacité encore disponible peuvent laisser le CodingAgent sur le provider actuel.
