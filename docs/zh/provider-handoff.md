@@ -54,6 +54,12 @@ canonicalUrl: https://agentkavor.com/zh/docs/provider-handoff
 
 **预期结果。** Codex 会说出改动仅限于 `README.md`，并说明还有哪些工作要做。如果答复没有提到这条限制，请重新说明，再允许它编辑。如果手动切回这个 CodingAgent 此前使用过的 provider，Kavor 会恢复该 provider 的旧会话，并让它访问上次离开之后发生的内容。
 
+## handoff 期间的启动设置与提示
+
+- **启动设置按提供方保存。** Kavor 会为 CodingAgent 用过的每个提供方保存模型、权限和 CLI 参数。切换回某个提供方时，会恢复它自己的设置。CodingAgent 从未用过的提供方，会以其常规默认值启动，且不会从上一个提供方复制任何内容。若使用 Role，则由 Role 决定模型和思考级别。
+- **Skip trust prompts 适用于新的启动。** 开启时，Kavor 会回答目标的文件夹信任提示，handoff 继续进行。关闭时，如果 Claude Code 询问是否信任该文件夹，Kavor 不会作出任何回答，handoff 会失败，并显示“Claude Code is asking whether to trust this folder. Answer it in the terminal, then retry.”。
+- **更新提示从不由 Kavor 代为回答。** 当目标打开其自己的更新界面时，例如 Codex 的“Update available”，handoff 会失败，并提示该提供方正在显示更新提示，需要先在终端中处理，然后再重试。CodingAgent 会留在源提供方和源会话上。自动 handoff 同样如此。
+
 ## Kavor 何时会自动切换
 
 如果某个 provider 的额度耗尽，Kavor 可以在本轮结束后寻找其他选择。账户轮换会优先尝试，用的是**同一个 provider** 下的其他账户。自动 Handoff 则会切换到**另一个 provider**，前提是 Kavor 确认当前 provider 下符合条件的账户都没有剩余额度。如果使用固定账户、根据用量无法确认剩余额度，或仍有额度可用，CodingAgent 可能会继续使用当前 provider。

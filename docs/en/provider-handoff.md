@@ -54,6 +54,12 @@ Before editing, summarize the restriction and next step we agreed on in the prev
 
 **Expected result.** Codex identifies that the work is limited to `README.md` and explains what still needs to happen. If the reply misses the restriction, restate it before you allow edits. If you manually switch back to a provider this CodingAgent has used, Kavor resumes that provider's earlier session with access to what happened since you left.
 
+## Startup settings and prompts during a handoff
+
+- **Startup settings stay with each provider.** Kavor keeps the model, permission and CLI arguments of every provider the CodingAgent has used. Returning to a provider restores its own settings. A provider the CodingAgent has never used starts with its usual defaults, and nothing is copied from the previous provider. With a Role, the Role sets the model and thinking level.
+- **Skip trust prompts applies to the new start.** When it is on, Kavor answers the destination's folder-trust prompt and the handoff continues. When it is off and Claude Code asks whether to trust the folder, Kavor answers nothing. The handoff fails with "Claude Code is asking whether to trust this folder. Answer it in the terminal, then retry."
+- **Update prompts are never answered for you.** When the destination opens its own update screen, for example Codex's "Update available", the handoff fails and says that the provider is showing its update prompt, to be answered in the terminal before you retry. The CodingAgent stays on its source provider and session. This applies to automatic handoffs too.
+
 ## When Kavor can switch automatically
 
 If a provider runs out of capacity, Kavor can look for an alternative at the end of a turn. Account rotation takes priority and uses a different login with the **same provider**. Automatic Handoff switches **providers** once Kavor confirms that the eligible accounts on the current provider have no capacity left. A fixed account, an inconclusive usage reading, or remaining capacity can keep the CodingAgent where it is.

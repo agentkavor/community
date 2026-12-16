@@ -50,6 +50,7 @@ Ilustração da interface com valores registrados na captura de referência; nã
 - Uma janela fica âmbar ao atingir o limite de rotação. O indicador inteiro fica vermelho-claro quando todas as
   contas que Automatic pode usar nesse Workspace estão confirmadamente no limite configurado ou além dele. Isso é
   informação de capacidade, não um bloqueio de trabalho.
+- Uma conta Claude que o Kavor lê apenas parcialmente, com a legenda **Partial reading**, conta como sem capacidade quando uma janela que ele leu está no limite ou acima dele. Uma conta lida parcialmente nunca é escolhida em vez de uma conta lida por completo com capacidade disponível.
 
 ### Confira as janelas e a leitura
 

@@ -50,6 +50,7 @@ Ilustración de la interfaz con valores registrados en la captura de referencia;
 - Una ventana se vuelve ámbar al alcanzar el umbral de rotación. El indicador entero se vuelve rojo claro cuando se
   confirma que todas las cuentas que Automatic puede usar en ese Workspace están en el umbral configurado o por
   encima. Es información de capacidad, no un bloqueo del trabajo.
+- Una cuenta de Claude que Kavor lee solo parcialmente, con la leyenda **Partial reading**, cuenta como sin capacidad cuando una ventana que sí leyó está en el umbral o por encima. Una cuenta leída parcialmente nunca se elige antes que una cuenta leída completa con capacidad disponible.
 
 ### Comprueba las ventanas y la lectura
 
