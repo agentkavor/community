@@ -54,6 +54,12 @@ Antes de editar, resuma a restrição e a próxima etapa que ficaram combinadas 
 
 **Resultado esperado:** o Codex identifica que o trabalho está limitado a `README.md` e explica o que falta fazer. Se a resposta não recuperar isso, informe a restrição de novo antes de autorizar a edição. Se você voltar manualmente a um provider já usado por esse CodingAgent, o Kavor retoma a sessão anterior desse provider com acesso ao que aconteceu desde a última saída.
 
+## Configurações de inicialização e avisos durante um handoff
+
+- **As configurações de inicialização ficam com cada provider.** O Kavor guarda o modelo, a permissão e os argumentos de CLI de cada provider que o CodingAgent já usou. Voltar a um provider restaura as configurações dele. Um provider que o CodingAgent nunca usou começa com as configurações que você usou por último nesse provider, quando você está conectado e elas estão guardadas; senão, com os padrões dele. Nada é copiado do provider anterior. Com um Role, o Role define o modelo e o nível de raciocínio.
+- **Skip trust prompts vale para o novo início.** Quando está ativado, o Kavor responde ao aviso de confiança de pasta do destino e o handoff continua. Quando está desativado e o Claude Code pergunta se deve confiar na pasta, o Kavor não responde nada. O handoff falha com a mensagem "Claude Code is asking whether to trust this folder. Answer it in the terminal, then retry."
+- **Avisos de atualização nunca são respondidos por você.** Quando o destino abre a própria tela de atualização, por exemplo o "Update available" do Codex, o handoff falha informando que o provider está mostrando o aviso de atualização, que deve ser respondido no terminal antes de tentar de novo. O CodingAgent permanece no provider e na sessão de origem. Isso vale também para handoffs automáticos.
+
 ## Quando o Kavor pode trocar sozinho
 
 Se um provider esgotar a capacidade, o Kavor pode buscar uma alternativa ao fim do turno. A troca de conta usa outro login do **mesmo provider** e a rotação tem prioridade. O Handoff automático é uma troca de **provider** e depende de o Kavor confirmar que a capacidade disponível das contas elegíveis no provider atual se esgotou. Uma conta fixa, uma leitura de uso inconclusiva ou capacidade ainda disponível podem manter o CodingAgent onde está.
