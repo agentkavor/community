@@ -50,8 +50,6 @@ Interface illustration rendered with recorded reference values; it is not a fres
 - A window turns amber when it reaches the rotation threshold. The entire indicator turns light red when all
   accounts Automatic can use in that Workspace are confirmed at or beyond the configured threshold. This is capacity
   information, not a block on work.
-- A Claude account that Kavor reads only partly, with the **Partial reading** caption, counts as out of capacity when a
-  window it did read is at or over the threshold. A partly read account is never chosen over a fully read account with room.
 
 ### Check the windows and the reading
 
