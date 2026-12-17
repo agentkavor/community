@@ -45,7 +45,6 @@ canonicalUrl: https://agentkavor.com/zh/docs/coding-agent-accounts
   同时被其他 CodingAgents 使用的账户也可能计入。**+N?** 表示还有未知读数；只有一个账户的 provider 不显示储备数。
 - 某个窗口达到轮换阈值时会变为琥珀色。当该 Workspace 的 Automatic 可用的所有账户都已确认达到或超过配置的阈值时，
   整个指示器会变为浅红色。这是容量信息，不会阻止工作。
-- 当 Kavor 只能部分读取某个 Claude 账户，并显示 **Partial reading** 说明时，如果其中已读取的某个窗口达到或超过阈值，该账户会被视为没有容量。部分读取的账户永远不会优先于有余量的完整读取账户被选中。
 
 ### 查看窗口与读数
 
