@@ -22,6 +22,8 @@ The first time, it opens on **Details & roots**. After that, it reopens on the l
 
 When an update is ready, the **System** category shows a cyan dot, and the header button keeps its update indicator.
 
+Once 3.0.13 opens a profile, Kavor 3.0.11 and earlier can no longer open it: they close at startup without a message. Your data isn't changed. Before it updates the profile, Kavor saves a copy of it in the same folder.
+
 ## What applies to the Workspace and what applies to all of Kavor
 
 The left column has two groups:
