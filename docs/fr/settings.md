@@ -23,6 +23,8 @@ La première fois, elle s'ouvre sur **Details & roots**. Ensuite, elle rouvre la
 Lorsqu'une mise à jour est prête, la catégorie **System** affiche un point cyan, et le bouton de l'en-tête conserve
 l'indicateur de mise à jour.
 
+Une fois qu'un profil a été ouvert par la 3.0.13, Kavor 3.0.11 et les versions antérieures ne peuvent plus l'ouvrir : ils se ferment au démarrage sans aucun message. Vos données ne sont pas modifiées. Avant de mettre à jour le profil, Kavor enregistre une copie dans le même dossier.
+
 ## Ce qui s'applique au Workspace et ce qui s'applique à tout Kavor
 
 La colonne de gauche comporte deux groupes :
