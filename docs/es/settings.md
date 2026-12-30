@@ -23,6 +23,8 @@ La primera vez se abre en **Details & roots**. Después, vuelve a abrirse en la 
 Cuando hay una actualización lista, la categoría **System** muestra un punto cian, y el botón del encabezado conserva el
 indicador de actualización.
 
+Una vez que la 3.0.13 abre un perfil, Kavor 3.0.11 y anteriores ya no pueden abrirlo: se cierran al iniciar sin ningún mensaje. Tus datos no cambian. Antes de actualizar el perfil, Kavor guarda una copia en la misma carpeta.
+
 ## Qué se aplica al Workspace y qué a todo Kavor
 
 La columna izquierda tiene dos grupos:
