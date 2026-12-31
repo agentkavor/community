@@ -153,7 +153,7 @@ Kavor 会为每个网站记住你的回答，无论你是允许还是拒绝，�
 
 ### 后台页面可以休眠
 
-页面休眠默认关闭。要开启它，请打开 **Settings → Web Browser**，开启 **Hibernate background pages** 并选择时长：1 h、2 h、4 h、8 h 或 24 h。开启时默认已选中 2 h。该设置适用于所有 WebBrowsers；没有按 Node 设置的规则。
+页面休眠默认开启，时长为 2 h。现有 profile 在升级后也会开启。要更改，请打开 **Settings → Web Browser**，在 **Hibernate background pages** 中选择 1 h、2 h、4 h、8 h 或 24 h，或将其关闭。该设置适用于所有 WebBrowsers；没有按 Node 设置的规则。
 
 在所选的整段时间内，如果某个标签页一直不是屏幕上某个 WebBrowser 的可见标签页，也没有任何智能体操作过它，该标签页就会休眠。正在播放音频、有进行中的下载或打开了对话框的标签页永远不会休眠。
 

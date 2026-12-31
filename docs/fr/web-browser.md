@@ -195,9 +195,7 @@ version : une page ne peut donc pas partager votre écran dans le Web Browser.
 
 ### Les pages en arrière-plan peuvent hiberner
 
-L'hibernation des pages est désactivée par défaut. Pour l'activer, ouvrez **Settings → Web Browser**, activez
-**Hibernate background pages** et choisissez la durée : 1 h, 2 h, 4 h, 8 h ou 24 h. À l'activation, 2 h est déjà
-sélectionné. Le paramètre s'applique à tous les WebBrowsers ; il n'existe pas de règle par Node.
+L'hibernation des pages est activée par défaut, après 2 h. Cela inclut aussi les profils existants après une mise à jour. Pour la modifier, ouvrez **Settings → Web Browser**, où **Hibernate background pages** permet de choisir 1 h, 2 h, 4 h, 8 h ou 24 h, ou de la désactiver. Le paramètre s'applique à tous les WebBrowsers ; il n'existe pas de règle par Node.
 
 Un onglet hiberne lorsque, pendant toute la durée choisie, il n'a pas été l'onglet visible d'un WebBrowser à l'écran
 et qu'aucun agent ne l'a manipulé. Un onglet qui joue de l'audio, a un téléchargement en cours ou un dialogue ouvert
