@@ -200,9 +200,7 @@ página não pode compartilhar sua tela no Web Browser.
 
 ### Páginas em segundo plano podem hibernar
 
-A hibernação de páginas vem desligada. Para ligá-la, abra **Settings → Web Browser**, ligue
-**Hibernate background pages** e escolha o tempo: 1 h, 2 h, 4 h, 8 h ou 24 h. Ao ligar, 2 h já vem selecionado. A
-configuração vale para todos os WebBrowsers; não há uma regra por Node.
+A hibernação de páginas vem ligada por padrão, após 2 h. Isso vale também para perfis existentes depois de uma atualização. Para mudar, abra **Settings → Web Browser**, onde **Hibernate background pages** permite escolher 1 h, 2 h, 4 h, 8 h ou 24 h, ou desligar. A configuração vale para todos os WebBrowsers; não há uma regra por Node.
 
 Uma aba hiberna quando, durante todo o tempo escolhido, não foi a aba visível de um WebBrowser na tela e nenhum
 agente a operou. Uma aba que toca áudio, tem um download em andamento ou um diálogo aberto nunca hiberna.

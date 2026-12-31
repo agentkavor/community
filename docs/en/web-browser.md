@@ -190,9 +190,7 @@ your screen in the Web Browser.
 
 ### Background pages can hibernate
 
-Page hibernation is off by default. To turn it on, open **Settings → Web Browser**, turn on
-**Hibernate background pages**, and choose the time: 1 h, 2 h, 4 h, 8 h, or 24 h. When you turn it on, 2 h is already
-selected. The setting applies to every WebBrowser; there is no per-Node rule.
+Page hibernation is on by default, after 2 hours. This includes existing profiles after an upgrade. To change it, open **Settings → Web Browser**, where **Hibernate background pages** lets you choose 1 h, 2 h, 4 h, 8 h, or 24 h, or turn it off. The setting applies to every WebBrowser; there is no per-Node rule.
 
 A tab hibernates when, for the whole chosen time, it has not been the visible tab of a WebBrowser on screen and no
 agent has operated it. A tab that is playing audio, has a download in progress, or has an open dialog never hibernates.

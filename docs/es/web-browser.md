@@ -191,9 +191,7 @@ esta versión, así que una página no puede compartir tu pantalla en el Web Bro
 
 ### Las páginas en segundo plano pueden hibernar
 
-La hibernación de páginas viene desactivada. Para activarla, abre **Settings → Web Browser**, activa
-**Hibernate background pages** y elige el tiempo: 1 h, 2 h, 4 h, 8 h o 24 h. Al activarla, 2 h ya viene seleccionado.
-La configuración se aplica a todos los WebBrowsers; no hay una regla por Node.
+La hibernación de páginas viene activada por defecto, a las 2 h. Esto incluye también los perfiles existentes tras una actualización. Para cambiarla, abre **Settings → Web Browser**, donde **Hibernate background pages** te permite elegir 1 h, 2 h, 4 h, 8 h o 24 h, o desactivarla. La configuración se aplica a todos los WebBrowsers; no hay una regla por Node.
 
 Una pestaña hiberna cuando, durante todo el tiempo elegido, no fue la pestaña visible de un WebBrowser en pantalla y
 ningún agente la operó. Una pestaña que reproduce audio, tiene una descarga en curso o un diálogo abierto nunca hiberna.
