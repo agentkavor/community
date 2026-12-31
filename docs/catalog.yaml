@@ -77,7 +77,7 @@ documents:
     publishedAt: 2026-12-31T00:00:00Z
     prerelease: false
     sourceUrl: https://github.com/agentkavor/community/releases/tag/v3.0.15
-    sourceBodySha256: 577407301d8ac1f92c83382cb778120f7154ba6c7e7e8656d08ccc0eb65e3261
+    sourceBodySha256: ce08f08382bd737dbd99221350f1a6a49a7d60ad01e474691392c19352242fd7
   - id: release-notes-3.0.14
     kind: release-note
     slug: release-notes/3.0.14
