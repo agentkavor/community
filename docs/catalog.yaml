@@ -1,8 +1,8 @@
 schemaVersion: 1
-releaseId: docs-2026-12-30.5
+releaseId: docs-2026-12-31.1
 sourceRepository: digows/agentkavor-community
 currentProductVersion: 3.0.15
-previousReleaseId: docs-2026-12-30.4
+previousReleaseId: docs-2026-12-30.6
 locales:
   - slug: en
     languageTag: en
@@ -74,10 +74,10 @@ documents:
     agentReadable: true
     translationStatus: complete
     version: 3.0.15
-    publishedAt: 2026-12-30T00:00:00Z
+    publishedAt: 2026-12-31T00:00:00Z
     prerelease: false
     sourceUrl: https://github.com/agentkavor/community/releases/tag/v3.0.15
-    sourceBodySha256: b6c88ddd61489cba63f96f0b7dc4db3c0988e2ac9f8294e4dc4b54a80753a5ed
+    sourceBodySha256: 577407301d8ac1f92c83382cb778120f7154ba6c7e7e8656d08ccc0eb65e3261
   - id: release-notes-3.0.14
     kind: release-note
     slug: release-notes/3.0.14
